@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --canvas: #080d14;
+  --surface: #0e1622;
+  --surface-elevated: #131e2d;
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --accent-ice: #22d3ee;
+  --accent-ice-soft: #7dd3fc;
+  --accent-gold: #f59e0b;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--canvas);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Signature electric ice flame animations inspired by Lewo JR's Discord profile effect */
+@keyframes flame-flicker {
+  0%, 100% {
+    transform: scaleY(1) translateY(0) rotate(-1deg);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scaleY(1.12) translateY(-2px) rotate(1.5deg);
+    opacity: 1;
+  }
+}
+
+@keyframes candle-glow {
+  0%, 100% {
+    transform: scale(1) rotate(-1.5deg);
+    opacity: 0.95;
+  }
+  50% {
+    transform: scale(1.08, 1.15) rotate(1.5deg);
+    opacity: 1;
+  }
+}
+
+@keyframes smoke-rise {
+  0% {
+    transform: translateY(0) translateX(0) scale(0.6);
+    opacity: 0.7;
+  }
+  100% {
+    transform: translateY(-42px) translateX(10px) scale(1.8);
+    opacity: 0;
+  }
+}
+
+@keyframes eq-bar {
+  0%, 100% {
+    transform: scaleY(0.28);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes float-slow {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-flame {
+  transform-origin: bottom center;
+  animation: flame-flicker 1.9s ease-in-out infinite;
+}
+
+.animate-candle {
+  transform-origin: bottom center;
+  animation: candle-glow 1.1s ease-in-out infinite;
+}
+
+.animate-smoke {
+  animation: smoke-rise 1.4s ease-out forwards;
+}
+
+.animate-eq {
+  transform-origin: bottom center;
+  animation: eq-bar 0.85s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: float-slow 3.8s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-flame,
+  .animate-candle,
+  .animate-smoke,
+  .animate-eq,
+  .animate-float-slow {
+    animation: none !important;
+  }
+}

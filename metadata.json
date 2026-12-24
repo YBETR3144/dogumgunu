@@ -1,0 +1,6 @@
+{
+  "name": "Lewo JR — Doğum Günün Kutlu Olsun",
+  "description": "Lewo JR için Discord profilinden ilham alan interaktif doğum günü sürprizi, üflenebilir pasta, mini oyun ve mesaj duvarı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
