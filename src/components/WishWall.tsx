@@ -109,7 +109,7 @@ export function WishWall({
                 <Music className="h-5 w-5" aria-hidden="true" />
               </div>
               <div className="min-w-0">
-                <p className="text-xs text-slate-400">Spotify · Doğum Günü Özel</p>
+                <p className="text-xs text-slate-400">Spotify · 18. Yaş Özel</p>
                 <p className="truncate font-display text-base font-bold text-slate-50">
                   İyi ki Doğdun Lewo JR
                 </p>
@@ -198,7 +198,7 @@ export function WishWall({
                 }}
                 rows={3}
                 maxLength={260}
-                placeholder="Not eklemek için yaz..."
+                placeholder="18 yaşına hoş geldin! Mesajını buraya yaz..."
                 className="mt-1.5 w-full resize-none rounded-lg border border-slate-400/20 bg-[#080d14] px-3.5 py-2.5 text-sm text-slate-100 placeholder:text-slate-500 focus:border-cyan-400/60 focus:outline-none"
               />
               {error && <p className="mt-1.5 text-xs text-rose-400">{error}</p>}

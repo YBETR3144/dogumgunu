@@ -60,15 +60,15 @@ export function SurpriseCurtain({ onOpen }: SurpriseCurtainProps) {
         </div>
 
         <p className="mb-3 text-sm text-cyan-300/90">
-          {LEWO_PROFILE.username} <span aria-hidden="true">·</span> 24 Mar 2019&apos;dan beri
+          {LEWO_PROFILE.username} <span aria-hidden="true">·</span> 18. Yaş Günü Sürprizi
         </p>
 
         <h1 className="font-display text-balance text-4xl font-bold tracking-tight text-slate-50 sm:text-5xl">
-          Lewo JR için küçük bir sürpriz hazır
+          Lewo JR bugün <span className="text-amber-300">18</span> yaşına girdi
         </h1>
 
         <p className="mt-4 max-w-md text-[15px] leading-relaxed text-slate-400">
-          Sesi açabilirsen daha keyifli olur. Pastanın mumları, mini oyun ve ekibin mesaj duvarı içeride seni bekliyor.
+          Reşitliğe hoş geldin. Sesi açabilirsen daha keyifli olur — pasta, mini oyun ve ekip mesajları içeride seni bekliyor.
         </p>
 
         <button

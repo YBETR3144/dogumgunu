@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { CakeSlice, PartyPopper, RotateCcw, Volume2, VolumeX, X } from 'lucide-react';
+import { CakeSlice, Download, PartyPopper, RotateCcw, Volume2, VolumeX, X } from 'lucide-react';
 import { BirthdayCake } from './components/BirthdayCake';
 import { ConfettiCanvas, type ConfettiHandle } from './components/ConfettiCanvas';
 import { GameTributes } from './components/GameTributes';
@@ -17,6 +17,7 @@ import {
   playSurpriseFanfare,
   playVictorySound,
 } from './utils/audio';
+import { downloadStandaloneBirthdayHtml } from './utils/exportStandalone';
 
 export default function App() {
   const [revealed, setRevealed] = useState(false);
@@ -174,15 +175,15 @@ export default function App() {
             <div className="flex flex-col justify-between py-2 lg:col-span-6">
               <div>
                 <p className="text-sm text-cyan-300">
-                  24 Aralık 2026 <span aria-hidden="true" className="mx-2 text-slate-600">·</span> Özel kutlama sayfası
+                  24 Aralık 2026 <span aria-hidden="true" className="mx-2 text-slate-600">·</span> 18. Yaş Günü Özel
                 </p>
 
                 <h1 className="font-display text-balance mt-4 text-4xl font-bold tracking-tight text-slate-50 sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08]">
-                  İyi ki doğdun, Lewo JR
+                  18 yaşına hoş geldin, Lewo JR
                 </h1>
 
                 <p className="mt-5 max-w-lg text-base leading-relaxed text-slate-300">
-                  24 Mar 2019&apos;dan beri Discord&apos;un en mavi alevli profili. Bugün rahatsız etmek serbest — mumları üfle, mini oyunda rekor kır ve ekip notlarını oku.
+                  Bugün resmen 18! 24 Mar 2019&apos;dan beri Discord&apos;un en mavi alevli profili. Rahatsız etmek serbest — mumları üfle, mini oyunda rekor kır ve ekip notlarını oku.
                 </p>
 
                 <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -211,6 +212,18 @@ export default function App() {
                       </>
                     )}
                   </button>
+
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playChime(muted, 1.1);
+                      downloadStandaloneBirthdayHtml();
+                    }}
+                    className="inline-flex min-h-[46px] items-center gap-2 rounded-lg border border-cyan-400/35 bg-cyan-400/10 px-4 py-2.5 text-sm font-medium text-cyan-200 transition-colors hover:bg-cyan-400/20 whitespace-nowrap shrink-0 cursor-pointer"
+                  >
+                    <Download className="h-4 w-4" aria-hidden="true" />
+                    Tek Dosya İndir (.html)
+                  </button>
                 </div>
               </div>
 
@@ -237,6 +250,12 @@ export default function App() {
           {/* 4-column full-width lore strip below the hero split */}
           <div className="mt-12 grid grid-cols-2 gap-x-6 gap-y-6 border-y border-slate-400/15 py-7 sm:grid-cols-4">
             <div>
+              <p className="font-mono-tabular text-2xl font-semibold text-amber-300">
+                18 Yaş
+              </p>
+              <p className="mt-1 text-xs text-slate-400">Reşitlik bugün başladı</p>
+            </div>
+            <div>
               <p className="font-mono-tabular text-2xl font-semibold text-slate-50">
                 24 Mar 2019
               </p>
@@ -254,12 +273,6 @@ export default function App() {
               </p>
               <p className="mt-1 text-xs text-slate-400">Ortak sunucu, sayısız anı</p>
             </div>
-            <div>
-              <p className="font-mono-tabular text-2xl font-semibold text-amber-300">
-                {LEWO_PROFILE.brawlhallaStreak} Gün
-              </p>
-              <p className="mt-1 text-xs text-slate-400">Aktif Brawlhalla serisi</p>
-            </div>
           </div>
         </section>
 
@@ -268,7 +281,7 @@ export default function App() {
           <div className="mb-8">
             <p className="text-xs text-cyan-300">01. Kutlama Anı</p>
             <h2 className="font-display text-balance mt-1.5 text-3xl font-bold tracking-tight text-slate-50">
-              Yedi oyunun mumunu üfle, dilek sertifikanı aç
+              18. yaş pastasının mumlarını üfle, sertifikanı aç
             </h2>
           </div>
 
@@ -328,17 +341,27 @@ export default function App() {
           <p>
             <span className="font-display font-semibold text-slate-200">Lewo JR</span>
             <span aria-hidden="true" className="mx-2 text-slate-600">·</span>
-            Doğum günün kutlu olsun, nice mutlu yaşlara.
+            18. yaş günün kutlu olsun, nice mutlu yaşlara.
           </p>
 
-          <button
-            type="button"
-            onClick={handleReplaySurprise}
-            className="inline-flex items-center gap-1.5 text-xs font-medium text-cyan-300 transition-colors hover:text-cyan-200 whitespace-nowrap shrink-0 cursor-pointer"
-          >
-            <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
-            Açılış sürprizini tekrar izle
-          </button>
+          <div className="flex flex-wrap items-center gap-5">
+            <button
+              type="button"
+              onClick={() => downloadStandaloneBirthdayHtml()}
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-slate-300 transition-colors hover:text-white whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              <Download className="h-3.5 w-3.5" aria-hidden="true" />
+              Çevrimdışı HTML indir
+            </button>
+            <button
+              type="button"
+              onClick={handleReplaySurprise}
+              className="inline-flex items-center gap-1.5 text-xs font-medium text-cyan-300 transition-colors hover:text-cyan-200 whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
+              Açılış sürprizini tekrar izle
+            </button>
+          </div>
         </div>
       </footer>
 

@@ -171,8 +171,15 @@ export function BirthdayCake({
           </span>
         </div>
 
-        {/* SVG Birthday Cake with 7 clickable candles */}
+        {/* SVG Birthday Cake with 18 topper + 7 clickable candles */}
         <div className="relative mx-auto my-8 flex w-full max-w-[480px] flex-col items-center">
+          {/* Glowing 18 Milestone Topper */}
+          <div className="mb-1 flex items-center justify-center gap-1 select-none" aria-hidden="true">
+            <span className="font-display text-4xl font-bold leading-none text-amber-300 drop-shadow-[0_0_18px_rgba(245,158,11,0.55)]">
+              18
+            </span>
+          </div>
+
           {/* Candles row positioned directly above the top tier */}
           <div className="relative z-10 flex w-[84%] items-end justify-between px-2">
             {GAME_TRIBUTES.map((game, i) => {
@@ -255,7 +262,7 @@ export function BirthdayCake({
               fontFamily="Bricolage Grotesque, sans-serif"
               letterSpacing="1"
             >
-              İYİ Kİ DOĞDUN LEWO
+              İYİ Kİ DOĞDUN 18&apos;LİK LEWO
             </text>
 
             {/* Bottom wider tier */}
@@ -342,7 +349,7 @@ export function BirthdayCake({
         <div>
           <p className="text-xs text-slate-400">Dilek kutusu · {allOut ? 'Kilidi açıldı' : 'Mumlar sönünce açılır'}</p>
           <h4 className="font-display mt-1 text-xl font-bold text-slate-50">
-            {allOut ? 'Resmi Doğum Günü Sertifikası' : 'Gizli dileğini yaz'}
+            {allOut ? 'Resmi 18. Yaş Sertifikası' : 'Gizli 18. yaş dileğini yaz'}
           </h4>
 
           {!allOut ? (
@@ -402,7 +409,7 @@ export function BirthdayCake({
               <div className="mt-5 grid grid-cols-2 gap-3 border-t border-slate-400/15 pt-4 text-xs">
                 <div>
                   <span className="text-slate-500">Unvan</span>
-                  <p className="mt-0.5 font-medium text-cyan-200">Doğum Günü Kralı</p>
+                  <p className="mt-0.5 font-medium text-cyan-200">18 Yaş Efsanesi</p>
                 </div>
                 <div>
                   <span className="text-slate-500">Tarih</span>

@@ -28,6 +28,7 @@ export interface StatusMode {
 export const LEWO_PROFILE = {
   displayName: 'Lewo JR',
   username: 'lewojr',
+  age: 18,
   memberSince: '24 Mar 2019',
   friendsSince: '18 Kas 2026',
   mutualFriends: 23,
@@ -43,28 +44,28 @@ export const STATUS_MODES: StatusMode[] = [
     label: 'Rahatsız Etmeyin',
     shortLabel: 'Klasik Mod',
     color: '#f43f5e',
-    reaction: 'Bugün rahatsız etmek serbest — doğum günün kutlu olsun!',
+    reaction: 'Bugün rahatsız etmek serbest — 18 yaşın kutlu olsun!',
   },
   {
     id: 'party',
-    label: 'Kutlama Modu',
-    shortLabel: 'Aktif Parti',
+    label: '18. Yaş Kutlama Modu',
+    shortLabel: 'Reşit Oldu',
     color: '#22d3ee',
-    reaction: 'Konfetiler hazır, ekip toplandı. Sahne senin Lewo JR.',
+    reaction: 'Konfetiler hazır, ekip toplandı. 18 yaşında sahne senin Lewo JR.',
   },
   {
     id: 'streak',
     label: 'Brawlhalla Serisinde',
     shortLabel: '4 Günlük Seri',
     color: '#f59e0b',
-    reaction: 'Doğum gününde bile seri bozulmuyor, saygı duyulur.',
+    reaction: '18. yaş gününde bile seri bozulmuyor, saygı duyulur.',
   },
   {
     id: 'cake',
     label: 'Pasta Kesiliyor',
     shortLabel: 'Dilek Zamanı',
     color: '#34d399',
-    reaction: 'İlk dilim en büyük olanı. Mumları üflemeyi unutma!',
+    reaction: '18. yaş pastasının ilk dilimi senin. Mumları üflemeyi unutma!',
   },
 ];
 
@@ -172,8 +173,8 @@ export const GAME_TRIBUTES: GameTribute[] = [
 ];
 
 export const WISH_STARTERS: string[] = [
-  'Yeni yaşın hep win streak olsun, iyi ki doğdun Lewo JR!',
-  'CS2\'de full buy, hayatta full mutluluk dilerim.',
-  '24 Mar 2019\'dan beri buraları renklendirdiğin için teşekkürler.',
-  'Mumları üflemeden önce Brawlhalla serisini unutma, nice senelere!',
+  '18 yaşına hoş geldin Lewo JR! Yeni yaşın hep win streak olsun.',
+  'Reşitlik hayırlı olsun! CS2\'de full buy, hayatta full mutluluk dilerim.',
+  '24 Mar 2019\'dan beri buraları renklendirdiğin için teşekkürler, iyi ki 18 oldun.',
+  '18. yaş pastasının mumlarını üflemeden önce Brawlhalla serisini unutma!',
 ];
